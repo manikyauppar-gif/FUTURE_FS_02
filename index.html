@@ -12,21 +12,21 @@
 
   <style>
     :root {
-      --bg-dark: #060d21;
-      --card-bg: #0f1b38;
-      --border-color: #1d315e;
-      --accent-cyan: #38bdf8;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
+      --bg-dark: #F8F5EE; /* Cream Beige Background */
+      --card-bg: #FFFFFF; /* Clean Off-White Card */
+      --border-color: #E5DEC9; /* Warm Taupe Border */
+      --accent-cyan: #B45309; /* Warm Amber Accent */
+      --text-main: #2A241E; /* Dark Charcoal Text */
+      --text-muted: #736B60; /* Muted Warm Gray/Brown Text */
       
       /* Status Colors */
-      --status-new-bg: rgba(56, 189, 248, 0.15);
-      --status-new-text: #38bdf8;
-      --status-contacted-bg: rgba(245, 158, 11, 0.15);
-      --status-contacted-text: #f59e0b;
+      --status-new-bg: rgba(180, 83, 9, 0.12);
+      --status-new-text: #B45309;
+      --status-contacted-bg: rgba(217, 119, 6, 0.15);
+      --status-contacted-text: #D97706;
       --status-converted-bg: rgba(16, 185, 129, 0.15);
-      --status-converted-text: #10b981;
-      --danger-red: #ef4444;
+      --status-converted-text: #059669;
+      --danger-red: #DC2626;
     }
 
     * {
@@ -46,7 +46,7 @@
 
     /* Top Navigation Header */
     header {
-      background: rgba(6, 13, 33, 0.95);
+      background: #FFFFFF;
       border-bottom: 1px solid var(--border-color);
       padding: 1.2rem 5%;
       display: flex;
@@ -55,6 +55,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
     }
 
     .brand {
@@ -71,6 +72,7 @@
     .brand h1 {
       font-size: 1.3rem;
       font-weight: 800;
+      color: var(--text-main);
     }
 
     .brand p {
@@ -98,13 +100,13 @@
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+      background: linear-gradient(135deg, #C26D20 0%, #9A3412 100%);
       color: white;
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+      box-shadow: 0 4px 12px rgba(180, 83, 9, 0.25);
     }
 
     .btn-primary:hover {
-      box-shadow: 0 6px 20px rgba(56, 189, 248, 0.5);
+      box-shadow: 0 6px 20px rgba(180, 83, 9, 0.4);
       transform: translateY(-2px);
     }
 
@@ -144,6 +146,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
     }
 
     .kpi-info p {
@@ -156,6 +159,7 @@
       font-size: 2rem;
       font-weight: 800;
       margin-top: 0.2rem;
+      color: var(--text-main);
     }
 
     .kpi-icon {
@@ -168,7 +172,7 @@
       font-size: 1.4rem;
     }
 
-    .icon-total { background: rgba(99, 102, 241, 0.15); color: #818cf8; }
+    .icon-total { background: rgba(99, 102, 241, 0.12); color: #4F46E5; }
     .icon-new { background: var(--status-new-bg); color: var(--status-new-text); }
     .icon-contacted { background: var(--status-contacted-bg); color: var(--status-contacted-text); }
     .icon-converted { background: var(--status-converted-bg); color: var(--status-converted-text); }
@@ -228,7 +232,7 @@
 
     .filter-btn.active {
       background: var(--accent-cyan);
-      color: #000;
+      color: #FFFFFF;
       border-color: var(--accent-cyan);
     }
 
@@ -238,6 +242,7 @@
       border: 1px solid var(--border-color);
       border-radius: 12px;
       overflow-x: auto;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
     }
 
     table {
@@ -248,7 +253,7 @@
 
     th {
       padding: 1rem 1.5rem;
-      background: rgba(6, 13, 33, 0.5);
+      background: #F1ECE1;
       border-bottom: 1px solid var(--border-color);
       font-size: 0.85rem;
       color: var(--text-muted);
@@ -264,7 +269,7 @@
     }
 
     tr:last-child td { border-bottom: none; }
-    tr:hover td { background: rgba(255, 255, 255, 0.02); }
+    tr:hover td { background: rgba(0, 0, 0, 0.015); }
 
     .lead-name {
       font-weight: 700;
@@ -303,7 +308,7 @@
     }
 
     .status-select option {
-      background: var(--card-bg);
+      background: #FFFFFF;
       color: var(--text-main);
     }
 
@@ -326,8 +331,8 @@
       position: fixed;
       top: 0; left: 0;
       width: 100%; height: 100%;
-      background: rgba(4, 9, 23, 0.85);
-      backdrop-filter: blur(8px);
+      background: rgba(42, 36, 30, 0.6);
+      backdrop-filter: blur(6px);
       z-index: 2000;
       justify-content: center;
       align-items: center;
@@ -342,6 +347,7 @@
       border-radius: 16px;
       padding: 2rem;
       position: relative;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     }
 
     .close-modal {
@@ -362,6 +368,7 @@
       margin-bottom: 0.4rem;
       font-weight: 600;
       font-size: 0.88rem;
+      color: var(--text-main);
     }
 
     .form-group input,
@@ -390,6 +397,7 @@
       color: var(--text-muted);
       font-size: 0.85rem;
       margin-top: auto;
+      background: #FFFFFF;
     }
   </style>
 </head>
