@@ -1,28 +1,23 @@
-# FUTURE_FS_02# FUTURE_FS_02 - Client Lead Management System (Mini CRM)
+# LeadFlow — Client Lead Management System (Mini CRM)
 
-## Track Code
-FS (Full Stack Web Development)
-
-## Developer Information
-- **Name:** Manikya K Uppar
-- **Track:** Full Stack Web Development
-- **Organization:** Future Interns
-- **GitHub Username:** manikyauppar-gif
+## Developer
+**Manikya K Uppar** — Full Stack Web Developer & Software Engineer
 
 ## Overview
-A lightweight Client Relationship Management (CRM) web application designed to track incoming sales leads, update pipeline statuses, record internal follow-up notes, and search/filter records.
+A web-based Client Relationship Management (CRM) dashboard engineered to help business owners track client inquiries, update sales pipeline status stages, record follow-up notes, and export lead data.
 
 ## Tech Stack
-- **Frontend:** HTML5, CSS3, JavaScript
-- **Data Persistence:** LocalStorage API / REST API
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+)
+- **State & Persistence:** LocalStorage API
+- **Data Export:** CSV Generator Engine
 - **Hosting:** GitHub Pages
 
 ## Key Features
-- Dynamic lead dashboard with statistics (Total, New, Contacted, Converted)
-- Add new client lead modal with field validation
-- Real-time status update dropdowns (`New`, `Contacted`, `Converted`)
-- Interactive notes drawer/section per lead
-- Lead search and status filtering
+- **KPI Metrics Cards:** Real-time counter cards for Total, New, Contacted, and Converted leads.
+- **Live Pipeline Dropdowns:** Color-coded status updates (`New` ➔ `Contacted` ➔ `Converted`).
+- **Follow-up Notes Drawer:** Dedicated modal text area for client relationship management.
+- **Search & Filtering:** Instant keyword search and tab filtering by pipeline stage.
+- **Data Export:** One-click CSV dataset export for spreadsheet analysis.
 
 ## Live Demo
-https://manikyauppar-gif.github.io/FUTURE_FS_02/
+🌐 [https://manikyauppar-gif.github.io/client-lead-crm/](https://manikyauppar-gif.github.io/client-lead-crm/)
